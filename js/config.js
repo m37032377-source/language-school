@@ -9,8 +9,7 @@ const API_URL = "https://web-basics-api-gagashaggy.msk1.amvera.tech/exam/api";
 const API_KEY = "e4d6fe31-98ef-3840-a9e5-e51f5b690f4b";
 
 // Ключ JavaScript API Яндекс Карт (developer.tech.yandex.ru).
-// Пустая строка — карта подключается без ключа.
-const YANDEX_MAPS_API_KEY = "";
+const YANDEX_MAPS_API_KEY = "3f20318a-bce5-4bd4-9e4b-5a364acefe46";
 
 // Сколько записей показывать на одной странице таблицы
 const PAGE_SIZE = 5;
